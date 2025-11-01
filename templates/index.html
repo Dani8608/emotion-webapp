@@ -1,0 +1,53 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>😊 Real-Time Emotion Detection</h1>
+  <video id="camera" autoplay></video>
+  <button id="capture">Capture</button>
+  <canvas id="canvas"></canvas>
+  <div id="result"></div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emotion Detection AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1> Real-Time Emotion Detection</h1>
+    <!-- <p class="subtitle">Powered by AI • Hugging Face Model Integration</p> -->
+
+    <div class="camera-container">
+      <video id="camera" autoplay></video>
+      <canvas id="canvas"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="capture">📸 Capture Emotion</button>
+    </div>
+
+    <div id="result" class="result-box hidden">
+      <p>Emotion: <span id="emotion-label">--</span></p>
+      <p>Confidence: <span id="confidence">--</span></p>
+    </div>
+
+    <footer>
+      <p>Made with ❤️ using Flask, OpenCV & Hugging Face</p>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
